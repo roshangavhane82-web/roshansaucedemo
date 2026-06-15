@@ -3,7 +3,7 @@ pipeline {
     stage 
     {
         stage ('checkout')
-        steps { git 'http://github.com/repo/app'}
+        steps { git 'https://github.com/roshangavhane82-web/roshansaucedemo.git'}
     }
      {
         stage ('build')
